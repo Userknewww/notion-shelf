@@ -1,0 +1,1102 @@
+{
+  "id": "5f6437f7-2cd1-4e98-a5ba-895ef632c2f8",
+  "siteName": "Notion Shelf",
+  "brandingPresets": [
+    {
+      "presetId": "00000000-c2f1-4b82-ba89-b716e68feb5f",
+      "brandIdentity": {
+        "designSummary": "**The Serene Command Center: Elegant Minimalism for Professional Clarity**\n\nThe Vision: To create a digital sanctuary for professionals, mirroring the quiet confidence and meticulous organization of a high-end bespoke service. The design will embody elegance through generous whitespace, balanced symmetry, and a refined typographic hierarchy. It's about presenting a powerful, yet understated, tool that instills trust and communicates premium quality without being ostentatious.\n\n**Execution Blueprint:**\n1. Embrace Generous Whitespace: Every element will be afforded ample breathing room, creating a sense of calm and focus. This is the foundation of elegance.\n2. Balanced Layouts: Prioritize symmetrical arrangements and clear visual flow. Content blocks will be thoughtfully aligned to guide the user's eye effortlessly.\n3. Refined Typography: A classic serif for headlines will convey authority and sophistication, while a clean, light sans-serif for body text ensures utmost readability and modern clarity.\n4. Subtle Color Accents: A dominant palette of off-white and soft greys will be punctuated by a single, sophisticated blue accent for interactive elements, reinforcing professionalism and trust.",
+        "toneOfVoice": "Professional, modern, discreet, business-focused, trustworthy, sophisticated, calm, clear.",
+        "tones": [
+          "Professional",
+          "Modern",
+          "Discreet",
+          "Business-focused",
+          "Trustworthy",
+          "Sophisticated",
+          "Calm",
+          "Clear"
+        ],
+        "designStyle": {
+          "primaryStyle": [
+            "Elegant"
+          ],
+          "supportingStyles": [
+            "Minimalist",
+            "Modern",
+            "Professional"
+          ]
+        },
+        "palette": {
+          "colors": {
+            "primary": "#007AFF",
+            "primaryForeground": "#FFFFFF",
+            "secondary": "#E0E0E0",
+            "secondaryForeground": "#333333",
+            "background": "#F8F9FA",
+            "foreground": "#333333",
+            "customColors": [
+              {
+                "name": "accentBlue",
+                "value": "#007AFF"
+              },
+              {
+                "name": "lightGrayBackground",
+                "value": "#F8F9FA"
+              },
+              {
+                "name": "darkText",
+                "value": "#333333"
+              },
+              {
+                "name": "borderGray",
+                "value": "#D3D3D3"
+              }
+            ]
+          },
+          "paletteUsageGuide": "The primary palette consists of a clean off-white background (#F8F9FA) and dark text (#333333) for maximum readability. A sophisticated blue (#007AFF) serves as the primary accent for CTAs, links, and key interactive elements. A lighter gray (#E0E0E0) is used for secondary backgrounds or dividers. Custom colors include a specific accent blue, a light gray for section backgrounds, dark text for contrast, and a subtle border gray.",
+          "paletteAccessibilityNotes": "Ensure sufficient contrast ratios between text and background colors, especially for primary and secondary text elements. The primary blue accent is chosen for its visibility against white and light gray backgrounds. All interactive elements using the accent blue must have clear hover states and sufficient contrast with their foreground text."
+        },
+        "typography": {
+          "headings": {
+            "font": {
+              "role": "Headings",
+              "fontFamily": "cormorantgaramond",
+              "fontJustification": ""
+            },
+            "headingsSimilarFonts": [],
+            "headingsUsageGuide": "Use Cormorant Garamond for all main headings (H1, H2, H3) to convey sophistication and authority. Ensure generous line height and appropriate letter spacing for optimal readability, especially for longer titles.",
+            "headingsAccessibilityNotes": "Maintain a minimum font size of 24px for H1 and H2 headings. Ensure adequate line height (at least 1.5x font size) and avoid overly condensed letter spacing to prevent readability issues."
+          },
+          "paragraphs": {
+            "font": {
+              "role": "Body Text",
+              "fontFamily": "sora",
+              "fontJustification": ""
+            },
+            "paragraphsSimilarFonts": [],
+            "paragraphsUsageGuide": "Sora is used for all body text, descriptions, and UI labels. Its clean, modern aesthetic ensures excellent readability across all devices. Maintain consistent line height and paragraph spacing.",
+            "paragraphsAccessibilityNotes": "Ensure body text is at least 16px. Line height should be between 1.5 and 1.7 times the font size. Paragraphs should not exceed 70-80 characters per line for optimal reading comfort."
+          },
+          "welcomeSectionTypography": {
+            "placement": "",
+            "implementation": ""
+          },
+          "fontSizes": [
+            {
+              "name": "xs",
+              "size": "0.875rem",
+              "lineHeight": "1.25",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "sm",
+              "size": "1rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0.01em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "base",
+              "size": "1.125rem",
+              "lineHeight": "1.6",
+              "letterSpacing": "0.005em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "lg",
+              "size": "1.25rem",
+              "lineHeight": "1.6",
+              "letterSpacing": "0",
+              "fontWeight": "400"
+            },
+            {
+              "name": "xl",
+              "size": "1.5rem",
+              "lineHeight": "1.4",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            },
+            {
+              "name": "2xl",
+              "size": "1.75rem",
+              "lineHeight": "1.3",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            },
+            {
+              "name": "3xl",
+              "size": "2rem",
+              "lineHeight": "1.25",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "4xl",
+              "size": "2.5rem",
+              "lineHeight": "1.2",
+              "letterSpacing": "-0.025em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "5xl",
+              "size": "3rem",
+              "lineHeight": "1.15",
+              "letterSpacing": "-0.03em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "6xl",
+              "size": "3.5rem",
+              "lineHeight": "1.1",
+              "letterSpacing": "-0.035em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "7xl",
+              "size": "4rem",
+              "lineHeight": "1.05",
+              "letterSpacing": "-0.04em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "8xl",
+              "size": "5rem",
+              "lineHeight": "1",
+              "letterSpacing": "-0.045em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "9xl",
+              "size": "6rem",
+              "lineHeight": "1",
+              "letterSpacing": "-0.05em",
+              "fontWeight": "700"
+            }
+          ]
+        },
+        "layout": {
+          "layoutDna": {
+            "densitySpectrum": "Spacious, with ample negative space to highlight content and create a premium feel.",
+            "contrastSpectrum": "Moderate contrast, primarily between text and background, with subtle use of accent colors for interactive elements.",
+            "gridAlignmentSpectrum": "Symmetrical and balanced, utilizing a clean grid system for order and clarity. Elements are aligned to create visual harmony.",
+            "negativeSpaceUsage": "Extensive use of whitespace to define sections, separate elements, and create a sense of calm and focus.",
+            "textVsImageEmphasis": "Emphasis on clear, concise text and well-structured information. Images are used sparingly and purposefully, often as subtle background elements or illustrative components.",
+            "complexitySpectrum": "Low complexity, focusing on essential elements and clear navigation. The design avoids visual clutter."
+          },
+          "grid": {
+            "compositionApproach": "Symmetrical Grid with Generous Padding",
+            "spacing": {
+              "columns": "12-column grid",
+              "rows": "Flexible row heights based on content",
+              "gaps": "Base unit: 8px. All grid gaps are 24px (3x base unit)."
+            },
+            "margins": "Generous outer margins to frame content and enhance readability.",
+            "padding": "Consistent internal padding within sections and components, typically multiples of the 8px base unit (e.g., 32px, 40px, 64px)."
+          },
+          "heroSectionLayout": "**The Elegant Introduction**\nComposition (Tailwind Spec): Full-screen container (`h-screen grid place-items-center p-8`). Headline (`text-7xl font-bold leading-tight`) and Subheadline (`text-2xl font-light leading-relaxed`) are vertically centered and left-aligned within a max-width container. Primary CTA button (`bg-primary text-primaryForeground font-bold py-4 px-8 rounded-lg text-xl`) is positioned below the subheadline.\nSignature Hook (Framer Motion Spec): Parent `motion.div` for the text content uses `variants` with `transition: { staggerChildren: 0.05 }`. Headline `motion.h1` and Subheadline `motion.p` have variants with `initial={{ opacity: 0, y: 30 }}` and `animate={{ opacity: 1, y: 0 }}`. Button has a subtle `whileHover={{ scale: 1.02, backgroundColor: '#0056b3' }}`."
+        },
+        "components": {
+          "containers": "Method: Whitespace, Style: 64px vertical margin between sections. Content within sections is contained within a max-width element with 24px horizontal padding.",
+          "images": "Layout Role: Integrated within content blocks, often full-width or aligned with text columns. | Gallery Type: Standard image display, no complex gallery patterns. Images are clean and unadorned, letting the content speak for itself.",
+          "buttons": "Primary: background-color: #007AFF, color: #FFFFFF, border-radius: 8px, padding: 16px 32px, font-weight: 700, transition: subtle hover effect. Secondary: background-color: transparent, color: #007AFF, border: 2px solid #007AFF, border-radius: 8px, padding: 16px 32px, font-weight: 700, transition: subtle hover effect."
+        },
+        "graphicElements": {
+          "icons": "Simple, line-based icons with a consistent stroke weight, using the accent blue or dark gray.",
+          "illustrations": "Minimalist, abstract illustrations or subtle graphic elements that complement the professional tone, avoiding busy or overly detailed artwork.",
+          "stickers": ""
+        }
+      },
+      "originImagesUrls": []
+    },
+    {
+      "presetId": "e3803693-24c3-4139-8260-016899e16953",
+      "brandIdentity": {
+        "designSummary": "This brand design embraces a minimalistic and modern editorial style, characterized by a restrained and professional color palette dominated by soft neutrals and muted pastels. The primary background is a very light grayish-white, complemented by subtle light blue content blocks that create visual separation without overwhelming the user. Typography is elegant and classic, featuring serif fonts for headings that convey sophistication and trustworthiness, paired with clean, readable serif or serif-inspired body text. The layout employs a balanced two-column grid with generous white space, ensuring clarity and ease of navigation. Abstract geometric dot-matrix style graphics subtly reinforce the AI and technology theme, integrated as understated visual motifs. UI elements such as navigation and buttons are minimal and refined, using thin lines and subtle contrasts to maintain the airy and professional aesthetic. Overall, the design communicates a calm, authoritative, and approachable tone suitable for professional consulting and technology sectors.",
+        "toneOfVoice": "Professional, calm, authoritative, and approachable with a sophisticated and trustworthy personality.",
+        "tones": [
+          "calm",
+          "professional",
+          "trustworthy",
+          "minimal",
+          "sophisticated",
+          "approachable",
+          "clean",
+          "modern",
+          "refined",
+          "balanced"
+        ],
+        "designStyle": {
+          "primaryStyle": [
+            "Minimalism",
+            "Editorial"
+          ],
+          "supportingStyles": [
+            "Modern",
+            "Tech-Inspired"
+          ]
+        },
+        "palette": {
+          "colors": {
+            "primary": "#B9D6E8",
+            "primaryForeground": "#333333",
+            "secondary": "#F9FAFB",
+            "secondaryForeground": "#333333",
+            "background": "#FFFFFF",
+            "customColors": [
+              {
+                "name": "darktext",
+                "value": "#333333"
+              },
+              {
+                "name": "buttonborder",
+                "value": "#333333"
+              },
+              {
+                "name": "contentblockbackground",
+                "value": "#E6F0F6"
+              },
+              {
+                "name": "foreground",
+                "value": "#333333"
+              },
+              {
+                "name": "destructive",
+                "value": "#DF3131"
+              },
+              {
+                "name": "destructiveforeground",
+                "value": "#FFFFFF"
+              }
+            ]
+          },
+          "paletteUsageGuide": "Use the 'background' color as the main page canvas to maintain a clean and open feel. The 'secondary' color is ideal for large content blocks or sections to create subtle visual separation without heavy contrast. The 'primary' color should be used for accent backgrounds or highlight areas, such as side panels or feature blocks, to add calm emphasis. Text should primarily use 'darkText' for maximum readability on all backgrounds. Buttons and interactive elements should use 'buttonBorder' for outlines and text to maintain a minimal and refined look. The 'contentBlockBackground' can be used for subtle backgrounds behind text or graphics to enhance hierarchy and focus. Combining 'primary' with 'primaryForeground' ensures accessible contrast for headings or callouts, while 'secondary' with 'secondaryForeground' supports body text and secondary content. Overall, colors are balanced to maintain a professional and approachable atmosphere with sufficient contrast for accessibility.",
+          "paletteAccessibilityNotes": "The 'primary' color paired with 'primaryForeground' meets WCAG AA standards for large text and UI elements, ensuring readability and accessibility. The 'secondary' color with 'secondaryForeground' also meets WCAG AA contrast ratios for body text and secondary content. The 'darkText' color on 'background' and 'secondary' backgrounds provides strong contrast for all text elements. Button borders and text using 'buttonBorder' on 'secondary' or 'background' maintain clear visibility and interactive affordance. Overall, the palette supports accessible typography and UI components across the site."
+        },
+        "typography": {
+          "headings": {
+            "font": {
+              "role": "Primary Heading Font",
+              "fontFamily": "bitter",
+              "fontJustification": ""
+            },
+            "headingsSimilarFonts": [
+              "playfair display",
+              "cormorantgaramond",
+              "raleway"
+            ],
+            "headingsUsageGuide": "Use the 'bitter' font for all primary headings to establish a clear hierarchy and refined tone. Headings should be sized prominently with ample line height and letter spacing to enhance readability and elegance. Pair headings with body text fonts that complement serif styles to maintain visual harmony. Use the 'primary' or 'darkText' colors for headings to ensure strong contrast against backgrounds. Avoid overly tight letter spacing to preserve the font's classic character. Headings can be spaced generously from body text to create a balanced and airy layout.",
+            "headingsAccessibilityNotes": "Headings in 'bitter' font with 'primaryForeground' or 'darkText' colors on 'primary' or 'background' colors meet WCAG AA contrast standards for all sizes, ensuring clear readability and accessibility."
+          },
+          "paragraphs": {
+            "font": {
+              "role": "Main Body Text Font",
+              "fontFamily": "madefor-display",
+              "fontJustification": ""
+            },
+            "paragraphsSimilarFonts": [
+              "raleway",
+              "playfair display",
+              "cormorantgaramond"
+            ],
+            "paragraphsUsageGuide": "Use the 'bitter' font for body text to maintain consistency and a professional appearance. Body text should be sized for comfortable reading with appropriate line height and letter spacing. Use 'darkText' or 'primaryForeground' colors for body text on 'secondary' or 'background' colors to ensure legibility. Maintain sufficient spacing between paragraphs and other elements to avoid clutter. Pair body text with serif headings for a cohesive editorial style. Avoid using body text in all caps or overly decorative styles to preserve clarity.",
+            "paragraphsAccessibilityNotes": "Body text in 'bitter' font with 'darkText' or 'primaryForeground' colors on 'secondary' or 'background' colors meets WCAG AA contrast requirements for normal and large text, supporting accessibility."
+          },
+          "welcomeSectionTypography": {
+            "placement": "Weighted Quadrant",
+            "implementation": "The welcome section uses a weighted quadrant layout where the left quadrant is dedicated to large, bold heading text aligned top-left, creating a strong visual anchor. The right quadrant features an abstract geometric graphic that balances the composition. This asymmetrical but balanced placement draws the eye naturally from text to image, emphasizing the message while maintaining visual interest. Generous white space surrounds the elements, enhancing clarity and focus. Typography here is large and prominent, using the 'bitter' font for headings with ample line height and letter spacing to convey authority and sophistication."
+          },
+          "fontSizes": [
+            {
+              "name": "xs",
+              "size": "0.75rem",
+              "lineHeight": "1.25",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "sm",
+              "size": "0.875rem",
+              "lineHeight": "1.35",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "base",
+              "size": "1rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0.025em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "lg",
+              "size": "1.125rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0.025em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "xl",
+              "size": "1.25rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            },
+            {
+              "name": "2xl",
+              "size": "1.5rem",
+              "lineHeight": "1.4",
+              "letterSpacing": "0.015em",
+              "fontWeight": "600"
+            },
+            {
+              "name": "3xl",
+              "size": "1.875rem",
+              "lineHeight": "1.3",
+              "letterSpacing": "0em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "4xl",
+              "size": "2.25rem",
+              "lineHeight": "1.2",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "5xl",
+              "size": "3rem",
+              "lineHeight": "1.1",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "6xl",
+              "size": "3.75rem",
+              "lineHeight": "1.1",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "800"
+            },
+            {
+              "name": "7xl",
+              "size": "4.5rem",
+              "lineHeight": "1.05",
+              "letterSpacing": "-0.025em",
+              "fontWeight": "800"
+            },
+            {
+              "name": "8xl",
+              "size": "6rem",
+              "lineHeight": "1",
+              "letterSpacing": "-0.03em",
+              "fontWeight": "900"
+            },
+            {
+              "name": "9xl",
+              "size": "8rem",
+              "lineHeight": "1",
+              "letterSpacing": "-0.035em",
+              "fontWeight": "900"
+            }
+          ]
+        },
+        "layout": {
+          "layoutDna": {
+            "densitySpectrum": "Balanced",
+            "contrastSpectrum": "Subtle",
+            "gridAlignmentSpectrum": "Strict Grid",
+            "negativeSpaceUsage": "Generous",
+            "textVsImageEmphasis": "Balanced",
+            "complexitySpectrum": "Simple & Clean"
+          },
+          "grid": {
+            "compositionApproach": "Two-column grid with alternating content blocks",
+            "spacing": {
+              "columns": "12-column grid",
+              "rows": "Defined content rows",
+              "gaps": "Consistent medium gaps"
+            },
+            "margins": "Generous page margins",
+            "padding": "Consistent padding within containers"
+          }
+        },
+        "components": {
+          "containers": "Containers use subtle background color blocks such as 'primary' and 'secondary' to visually separate content areas. They maintain generous padding and margin to ensure content clarity and breathing room. Borders are minimal or absent, relying on color contrast for separation.",
+          "images": "Images or graphics are treated as abstract geometric dot-matrix style shapes with monochromatic or muted pastel colors. They integrate seamlessly into the layout as side or background elements, maintaining the minimal and professional aesthetic.",
+          "buttons": "Buttons are minimal with thin borders using 'buttonBorder' color and transparent backgrounds. Text inside buttons uses 'darkText' for readability. Hover states may invert colors subtly or increase border weight to indicate interactivity without disrupting the clean design."
+        },
+        "graphicElements": {
+          "icons": "Icons are minimal line-based designs in 'darkText' or 'buttonBorder' colors, consistent with the overall minimal and professional style.",
+          "illustrations": "Illustrations are abstract, geometric, and pixelated or dot-matrix style, using monochromatic or muted pastel colors to reinforce the AI and technology theme subtly.",
+          "stickers": "No stickers or badges are present; the design avoids decorative elements to maintain a clean and professional look."
+        }
+      },
+      "originImagesUrls": [
+        "https://wixmp-fe53c9ff592a4da924211f23.wixmp.com/uploads/1752391231198-Screenshot%202025-07-13%20at%209.59.22.png"
+      ]
+    },
+    {
+      "presetId": "479a0a91-c312-4930-bb5e-c06bdccb87cb",
+      "brandIdentity": {
+        "designSummary": "This brand design embraces a modern, minimalistic aesthetic characterized by a high-contrast black and white base palette punctuated by a vivid neon yellow accent. The layout is grid-based and modular, providing clear content separation and generous white space that enhances readability and visual hierarchy. Typography plays a central role, featuring bold, geometric sans-serif fonts with a clean and slightly technical feel, used in large uppercase headings and medium-weight body text. The neon yellow accent color is strategically applied to navigation backgrounds, call-to-action blocks, and highlighted sections, creating energetic focal points without overwhelming the design. UI components are minimal and functional, with simple black text and icons ensuring clarity and accessibility. Overall, the design conveys professionalism, modernity, and creative vibrancy, suitable for contemporary cultural institutions or brands seeking a bold yet clean visual identity.",
+        "toneOfVoice": "Bold, modern, professional, and creative with a clear and confident personality.",
+        "tones": [
+          "bold",
+          "modern",
+          "minimal",
+          "energetic",
+          "professional",
+          "clean",
+          "accessible",
+          "creative",
+          "confident",
+          "structured"
+        ],
+        "designStyle": {
+          "primaryStyle": [
+            "Minimalism",
+            "Modernism"
+          ],
+          "supportingStyles": [
+            "Modular Design",
+            "High Contrast",
+            "Geometric Typography"
+          ]
+        },
+        "palette": {
+          "colors": {
+            "primary": "#000000",
+            "primaryForeground": "#FFFFFF",
+            "secondary": "#FFFFFF",
+            "secondaryForeground": "#000000",
+            "background": "#FFFFFF",
+            "customColors": [
+              {
+                "name": "neonaccent",
+                "value": "#E6FF00"
+              },
+              {
+                "name": "foreground",
+                "value": "#000000"
+              },
+              {
+                "name": "destructive",
+                "value": "#DF3131"
+              },
+              {
+                "name": "destructiveforeground",
+                "value": "#FFFFFF"
+              }
+            ]
+          },
+          "paletteUsageGuide": "Use the 'primary' color predominantly for text, icons, and key UI elements on light backgrounds to ensure maximum readability. The 'secondary' color serves as the main background, providing a clean and open canvas. The 'neonAccent' color is reserved for highlighting important interactive elements such as navigation bars, call-to-action blocks, and featured content backgrounds, always paired with 'primary' for text to maintain strong contrast. Avoid using 'neonAccent' for text to preserve legibility. The 'primaryForeground' and 'secondaryForeground' colors ensure text and icons stand out clearly against their respective backgrounds. This palette balances high contrast with vibrant energy, supporting accessibility and user engagement.",
+          "paletteAccessibilityNotes": "The combination of 'primary' text on 'secondary' background meets WCAG AA and AAA contrast standards for normal and large text. The 'neonAccent' background with 'primary' text also meets WCAG AA contrast requirements, ensuring readability for call-to-action areas. Black text on white background and vice versa provide optimal contrast. Care should be taken to avoid using 'neonAccent' for small text or low contrast elements to maintain accessibility compliance."
+        },
+        "typography": {
+          "headings": {
+            "font": {
+              "role": "Primary Heading Font",
+              "fontFamily": "barlow-medium",
+              "fontJustification": ""
+            },
+            "headingsSimilarFonts": [
+              "montserrat",
+              "oswald",
+              "avenir-lt-w01_85-heavy1475544"
+            ],
+            "headingsUsageGuide": "Use the heading font in uppercase or sentence case with large sizes to create a commanding presence. Pair headings with the paragraph font to maintain readability and balance. Maintain ample spacing around headings to enhance clarity. Use 'primary' color for headings on light backgrounds and 'primaryForeground' on dark backgrounds. Avoid using the neonAccent color for headings to preserve legibility.",
+            "headingsAccessibilityNotes": "Headings in 'primary' color on 'secondary' background meet WCAG AA and AAA contrast standards. Large font sizes further improve accessibility."
+          },
+          "paragraphs": {
+            "font": {
+              "role": "Main Body Text Font",
+              "fontFamily": "barlow-extralight",
+              "fontJustification": ""
+            },
+            "paragraphsSimilarFonts": [
+              "open sans",
+              "poppins-v2",
+              "nunito sans"
+            ],
+            "paragraphsUsageGuide": "Use the paragraph font for body text, captions, and smaller UI elements. Maintain consistent line height and letter spacing for readability. Use 'primary' color for text on 'secondary' backgrounds and 'primaryForeground' on dark backgrounds. Avoid using neonAccent for body text to ensure contrast and legibility.",
+            "paragraphsAccessibilityNotes": "Body text in 'primary' color on 'secondary' background meets WCAG AA contrast standards for normal text sizes. Larger text sizes meet AAA standards."
+          },
+          "welcomeSectionTypography": {
+            "placement": "Top-Third Anchor",
+            "implementation": "The welcome section uses large, bold headings anchored in the top third of the viewport, creating immediate visual impact. The text is left-aligned with generous white space around it, emphasizing clarity and focus. The neonAccent color is used as a background highlight behind key calls to action, contrasting with black text for readability. This placement draws the user's eye naturally from the top navigation down into the content."
+          },
+          "fontSizes": [
+            {
+              "name": "xs",
+              "size": "0.75rem",
+              "lineHeight": "1.2",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "sm",
+              "size": "0.875rem",
+              "lineHeight": "1.3",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "base",
+              "size": "1rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "lg",
+              "size": "1.125rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            },
+            {
+              "name": "xl",
+              "size": "1.25rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0em",
+              "fontWeight": "600"
+            },
+            {
+              "name": "2xl",
+              "size": "1.5rem",
+              "lineHeight": "1.4",
+              "letterSpacing": "0em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "3xl",
+              "size": "1.875rem",
+              "lineHeight": "1.3",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "700"
+            },
+            {
+              "name": "4xl",
+              "size": "2.25rem",
+              "lineHeight": "1.2",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "800"
+            },
+            {
+              "name": "5xl",
+              "size": "3rem",
+              "lineHeight": "1.1",
+              "letterSpacing": "-0.03em",
+              "fontWeight": "900"
+            },
+            {
+              "name": "6xl",
+              "size": "3.75rem",
+              "lineHeight": "1.1",
+              "letterSpacing": "-0.04em",
+              "fontWeight": "900"
+            },
+            {
+              "name": "7xl",
+              "size": "4.5rem",
+              "lineHeight": "1",
+              "letterSpacing": "-0.05em",
+              "fontWeight": "900"
+            },
+            {
+              "name": "8xl",
+              "size": "6rem",
+              "lineHeight": "1",
+              "letterSpacing": "-0.06em",
+              "fontWeight": "900"
+            },
+            {
+              "name": "9xl",
+              "size": "8rem",
+              "lineHeight": "1",
+              "letterSpacing": "-0.07em",
+              "fontWeight": "900"
+            }
+          ]
+        },
+        "layout": {
+          "layoutDna": {
+            "densitySpectrum": "Balanced",
+            "contrastSpectrum": "High-Contrast",
+            "gridAlignmentSpectrum": "Strict Grid",
+            "negativeSpaceUsage": "Generous",
+            "textVsImageEmphasis": "Balanced",
+            "complexitySpectrum": "Simple & Clean"
+          },
+          "grid": {
+            "compositionApproach": "Modular",
+            "spacing": {
+              "columns": "12-column grid",
+              "rows": "Defined content rows",
+              "gaps": "Consistent medium gaps"
+            },
+            "margins": "Generous page margins",
+            "padding": "Consistent padding within containers"
+          }
+        },
+        "components": {
+          "containers": "Containers use white or neonAccent backgrounds with clear boundaries defined by spacing rather than borders. They maintain consistent padding and margin to separate content blocks, supporting a modular and clean layout. The neonAccent container backgrounds highlight featured content or calls to action, always paired with black text for contrast.",
+          "images": "Images are presented in clean rectangular frames with no borders or shadows, maintaining a minimal and modern look. They are spaced generously from text and other elements to avoid clutter and maintain visual balance.",
+          "buttons": "Buttons are minimal and functional, typically black with white text or white with black text depending on background context. The 'Get tickets' button uses a black background with white text for prominence. Links are often underlined black text on white or neonAccent backgrounds, maintaining clarity and accessibility."
+        },
+        "graphicElements": {
+          "icons": "Icons are simple, monochromatic black line or solid shapes consistent with the minimalistic style. They are used sparingly in navigation and UI controls to support usability without visual clutter.",
+          "illustrations": "No decorative illustrations are present; the design relies on photography and abstract art images for visual interest.",
+          "stickers": "No sticker or badge style elements are used; emphasis is created through color blocks and typography."
+        }
+      },
+      "originImagesUrls": [
+        "https://wixmp-fe53c9ff592a4da924211f23.wixmp.com/uploads/1752423213959-Screenshot%202025-07-13%20at%2019.12.57.png"
+      ]
+    },
+    {
+      "presetId": "71ea0dab-ab2b-48e6-8153-743280ba2e78",
+      "brandIdentity": {
+        "designSummary": "This brand identity embraces a monochrome, high-contrast visual style centered on a black background with white foreground elements. The design is minimalistic yet refined, featuring classic serif typography with elegant, high-contrast letterforms that convey sophistication and timelessness. The layout is spacious and balanced, employing generous negative space and a modular grid system to create a clean, editorial aesthetic. Image cards are presented with subtle rotation and rounded corners, adding a dynamic and artistic flair without disrupting the overall minimalism. UI components such as buttons and testimonial containers maintain the monochrome palette with white text and thin white borders, reinforcing the brand's elegant and luxurious tone. This design language is versatile for premium service websites that seek to communicate intimacy, trust, and refinement through a restrained yet impactful visual approach.",
+        "toneOfVoice": "Sophisticated, elegant, refined, and trustworthy with a timeless and classic personality.",
+        "tones": [
+          "Elegant",
+          "Sophisticated",
+          "Minimalistic",
+          "Refined",
+          "Timeless",
+          "Luxurious",
+          "Intimate",
+          "Trustworthy",
+          "Clean",
+          "High-Contrast"
+        ],
+        "designStyle": {
+          "primaryStyle": [
+            "Minimalism",
+            "Editorial",
+            "Classic"
+          ],
+          "supportingStyles": [
+            "Modern",
+            "Luxury",
+            "Monochrome"
+          ]
+        },
+        "palette": {
+          "colors": {
+            "primary": "#ffffff",
+            "primaryForeground": "#000000",
+            "secondary": "#ededed",
+            "secondaryForeground": "#000000",
+            "background": "#000000",
+            "customColors": [
+              {
+                "name": "foreground",
+                "value": "#FFFFFF"
+              },
+              {
+                "name": "destructive",
+                "value": "#DF3131"
+              },
+              {
+                "name": "destructiveforeground",
+                "value": "#FFFFFF"
+              }
+            ]
+          },
+          "paletteUsageGuide": "Use the 'primary' black color as the dominant background to create a dramatic and elegant canvas. The 'primaryForeground' white color is used for all text, icons, and UI elements to ensure maximum readability and high contrast. The 'secondary' white color can be used for backgrounds of cards or containers, with 'secondaryForeground' black used for text within those containers to maintain contrast and legibility. This strict monochrome palette supports a timeless and sophisticated brand presence, with careful use of negative space and typography to create visual hierarchy and focus. Avoid introducing additional colors to preserve the minimalistic and editorial tone.",
+          "paletteAccessibilityNotes": "The combination of 'primary' black background with 'primaryForeground' white text provides excellent WCAG AA and AAA contrast ratios, ensuring accessibility for all users. Similarly, 'secondary' white backgrounds with 'secondaryForeground' black text also meet high accessibility standards. This palette supports clear readability and user comfort across all text sizes and UI elements."
+        },
+        "typography": {
+          "headings": {
+            "font": {
+              "role": "Primary Heading Font",
+              "fontFamily": "didot-w01-italic",
+              "fontJustification": ""
+            },
+            "headingsSimilarFonts": [
+              "baskervillemtw01-smbdit",
+              "bodoni-w01-poster",
+              "playfair display"
+            ],
+            "headingsUsageGuide": "Use the heading font for all major titles and section headers to convey elegance and refinement. Pair with the paragraph font to create a clear typographic hierarchy. Maintain ample spacing around headings to enhance readability and visual impact. The italic style adds a classic, editorial feel that complements the monochrome palette. Ensure headings are always displayed in 'primaryForeground' color on 'primary' background or 'secondaryForeground' on 'secondary' backgrounds for optimal contrast.",
+            "headingsAccessibilityNotes": "Headings in 'primaryForeground' on 'primary' background and 'secondaryForeground' on 'secondary' background meet WCAG AA contrast requirements, ensuring legibility for users with visual impairments."
+          },
+          "paragraphs": {
+            "font": {
+              "role": "Main Body Text Font",
+              "fontFamily": "baskervillemtw01-smbdit",
+              "fontJustification": ""
+            },
+            "paragraphsSimilarFonts": [
+              "didot-w01-italic",
+              "playfair display",
+              "cormorantgaramond"
+            ],
+            "paragraphsUsageGuide": "Use the paragraph font for all body text and smaller informational content. It pairs harmoniously with the heading font to maintain a consistent, elegant typographic voice. Maintain sufficient line height and letter spacing to enhance readability, especially on black backgrounds. Text should always be in 'primaryForeground' on 'primary' background or 'secondaryForeground' on 'secondary' backgrounds to ensure accessibility and visual clarity.",
+            "paragraphsAccessibilityNotes": "Body text colors and backgrounds meet WCAG AA contrast standards, supporting comfortable reading experiences for all users."
+          },
+          "welcomeSectionTypography": {
+            "placement": "Centered",
+            "implementation": "The welcome section typography is centrally aligned, creating a strong focal point. Large, elegant serif headings dominate the space, with ample negative space around them to emphasize their importance. The text is placed on a solid black background with white foreground text, ensuring maximum contrast and readability. This placement strategy reinforces the brand's sophisticated and timeless personality, drawing the visitor's attention immediately upon landing."
+          },
+          "fontSizes": [
+            {
+              "name": "xs",
+              "size": "0.75rem",
+              "lineHeight": "1.2",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "sm",
+              "size": "0.875rem",
+              "lineHeight": "1.3",
+              "letterSpacing": "0.02em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "base",
+              "size": "1rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0.025em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "lg",
+              "size": "1.125rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0.025em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "xl",
+              "size": "1.25rem",
+              "lineHeight": "1.5",
+              "letterSpacing": "0.03em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "2xl",
+              "size": "1.5rem",
+              "lineHeight": "1.4",
+              "letterSpacing": "0.03em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "3xl",
+              "size": "1.875rem",
+              "lineHeight": "1.3",
+              "letterSpacing": "0.035em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "4xl",
+              "size": "2.25rem",
+              "lineHeight": "1.2",
+              "letterSpacing": "0.04em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "5xl",
+              "size": "3rem",
+              "lineHeight": "1.1",
+              "letterSpacing": "0.04em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "6xl",
+              "size": "3.75rem",
+              "lineHeight": "1.1",
+              "letterSpacing": "0.045em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "7xl",
+              "size": "4.5rem",
+              "lineHeight": "1.05",
+              "letterSpacing": "0.05em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "8xl",
+              "size": "6rem",
+              "lineHeight": "1.05",
+              "letterSpacing": "0.05em",
+              "fontWeight": "400"
+            },
+            {
+              "name": "9xl",
+              "size": "8rem",
+              "lineHeight": "1",
+              "letterSpacing": "0.06em",
+              "fontWeight": "400"
+            }
+          ]
+        },
+        "layout": {
+          "layoutDna": {
+            "densitySpectrum": "Spacious",
+            "contrastSpectrum": "High-Contrast",
+            "gridAlignmentSpectrum": "Modular",
+            "negativeSpaceUsage": "Generous",
+            "textVsImageEmphasis": "Balanced",
+            "complexitySpectrum": "Simple & Clean"
+          },
+          "grid": {
+            "compositionApproach": "Modular",
+            "spacing": {
+              "columns": "12-column grid",
+              "rows": "Defined content rows",
+              "gaps": "Consistent medium gaps"
+            },
+            "margins": "Generous page margins",
+            "padding": "Consistent padding within containers"
+          }
+        },
+        "components": {
+          "containers": "Containers use solid 'secondary' white backgrounds with rounded corners and subtle shadows to create separation from the 'primary' black background. This enhances content focus while maintaining the monochrome palette. Padding is consistent to ensure content clarity and breathing room.",
+          "images": "Images are presented in cards with rounded corners and slight rotation for a dynamic, artistic effect. They are framed by white backgrounds to contrast against the black page background, emphasizing the content without adding color distractions.",
+          "buttons": "Buttons are minimalistic with thin white borders and white text on a black background. On hover or focus, subtle changes in opacity or border thickness may be used to indicate interactivity, maintaining the monochrome aesthetic."
+        },
+        "graphicElements": {
+          "icons": "Icons, if used, are simple line or solid white shapes consistent with the monochrome palette, ensuring they do not detract from the typography and imagery.",
+          "illustrations": "No illustrations are present; the design relies on photography and typography for visual interest.",
+          "stickers": "No stickers or badges are used, preserving the clean and elegant visual style."
+        }
+      },
+      "originImagesUrls": [
+        "https://wixmp-fe53c9ff592a4da924211f23.wixmp.com/uploads/1750173227756-Group%201000002200.jpg"
+      ]
+    }
+  ],
+  "brandBook": {
+    "tones": [
+      "Professional",
+      "Modern",
+      "Discreet",
+      "Business-focused",
+      "Trustworthy",
+      "Sophisticated",
+      "Calm",
+      "Clear"
+    ],
+    "designStyle": {
+      "primaryStyle": [
+        "Elegant"
+      ],
+      "supportingStyles": [
+        "Minimalist",
+        "Modern",
+        "Professional"
+      ]
+    },
+    "toneOfVoice": "Professional, modern, discreet, business-focused, trustworthy, sophisticated, calm, clear.",
+    "components": {
+      "images": "Layout Role: Integrated within content blocks, often full-width or aligned with text columns. | Gallery Type: Standard image display, no complex gallery patterns. Images are clean and unadorned, letting the content speak for itself.",
+      "buttons": "Primary: background-color: #007AFF, color: #FFFFFF, border-radius: 8px, padding: 16px 32px, font-weight: 700, transition: subtle hover effect. Secondary: background-color: transparent, color: #007AFF, border: 2px solid #007AFF, border-radius: 8px, padding: 16px 32px, font-weight: 700, transition: subtle hover effect.",
+      "containers": "Method: Whitespace, Style: 64px vertical margin between sections. Content within sections is contained within a max-width element with 24px horizontal padding."
+    },
+    "typography": {
+      "headings": {
+        "font": {
+          "role": "Headings",
+          "fontFamily": "cormorantgaramond",
+          "fontJustification": ""
+        },
+        "headingsUsageGuide": "Use Cormorant Garamond for all main headings (H1, H2, H3) to convey sophistication and authority. Ensure generous line height and appropriate letter spacing for optimal readability, especially for longer titles.",
+        "headingsSimilarFonts": [],
+        "headingsAccessibilityNotes": "Maintain a minimum font size of 24px for H1 and H2 headings. Ensure adequate line height (at least 1.5x font size) and avoid overly condensed letter spacing to prevent readability issues."
+      },
+      "fontSizes": [
+        {
+          "name": "xs",
+          "size": "0.875rem",
+          "letterSpacing": "0.02em",
+          "lineHeight": "1.25",
+          "fontWeight": "400"
+        },
+        {
+          "name": "sm",
+          "size": "1rem",
+          "letterSpacing": "0.01em",
+          "lineHeight": "1.5",
+          "fontWeight": "400"
+        },
+        {
+          "name": "base",
+          "size": "1.125rem",
+          "letterSpacing": "0.005em",
+          "lineHeight": "1.6",
+          "fontWeight": "400"
+        },
+        {
+          "name": "lg",
+          "size": "1.25rem",
+          "letterSpacing": "0",
+          "lineHeight": "1.6",
+          "fontWeight": "400"
+        },
+        {
+          "name": "xl",
+          "size": "1.5rem",
+          "letterSpacing": "-0.01em",
+          "lineHeight": "1.4",
+          "fontWeight": "600"
+        },
+        {
+          "name": "2xl",
+          "size": "1.75rem",
+          "letterSpacing": "-0.015em",
+          "lineHeight": "1.3",
+          "fontWeight": "600"
+        },
+        {
+          "name": "3xl",
+          "size": "2rem",
+          "letterSpacing": "-0.02em",
+          "lineHeight": "1.25",
+          "fontWeight": "700"
+        },
+        {
+          "name": "4xl",
+          "size": "2.5rem",
+          "letterSpacing": "-0.025em",
+          "lineHeight": "1.2",
+          "fontWeight": "700"
+        },
+        {
+          "name": "5xl",
+          "size": "3rem",
+          "letterSpacing": "-0.03em",
+          "lineHeight": "1.15",
+          "fontWeight": "700"
+        },
+        {
+          "name": "6xl",
+          "size": "3.5rem",
+          "letterSpacing": "-0.035em",
+          "lineHeight": "1.1",
+          "fontWeight": "700"
+        },
+        {
+          "name": "7xl",
+          "size": "4rem",
+          "letterSpacing": "-0.04em",
+          "lineHeight": "1.05",
+          "fontWeight": "700"
+        },
+        {
+          "name": "8xl",
+          "size": "5rem",
+          "letterSpacing": "-0.045em",
+          "lineHeight": "1",
+          "fontWeight": "700"
+        },
+        {
+          "name": "9xl",
+          "size": "6rem",
+          "letterSpacing": "-0.05em",
+          "lineHeight": "1",
+          "fontWeight": "700"
+        }
+      ],
+      "paragraphs": {
+        "font": {
+          "role": "Body Text",
+          "fontFamily": "sora",
+          "fontJustification": ""
+        },
+        "paragraphsUsageGuide": "Sora is used for all body text, descriptions, and UI labels. Its clean, modern aesthetic ensures excellent readability across all devices. Maintain consistent line height and paragraph spacing.",
+        "paragraphsSimilarFonts": [],
+        "paragraphsAccessibilityNotes": "Ensure body text is at least 16px. Line height should be between 1.5 and 1.7 times the font size. Paragraphs should not exceed 70-80 characters per line for optimal reading comfort."
+      },
+      "welcomeSectionTypography": {
+        "placement": "",
+        "implementation": ""
+      }
+    },
+    "originImagesUrls": [],
+    "layout": {
+      "grid": {
+        "margins": "Generous outer margins to frame content and enhance readability.",
+        "padding": "Consistent internal padding within sections and components, typically multiples of the 8px base unit (e.g., 32px, 40px, 64px).",
+        "spacing": {
+          "gaps": "Base unit: 8px. All grid gaps are 24px (3x base unit).",
+          "rows": "Flexible row heights based on content",
+          "columns": "12-column grid"
+        },
+        "compositionApproach": "Symmetrical Grid with Generous Padding"
+      },
+      "layoutDna": {
+        "contrastSpectrum": "Moderate contrast, primarily between text and background, with subtle use of accent colors for interactive elements.",
+        "densitySpectrum": "Spacious, with ample negative space to highlight content and create a premium feel.",
+        "textVsImageEmphasis": "Emphasis on clear, concise text and well-structured information. Images are used sparingly and purposefully, often as subtle background elements or illustrative components.",
+        "complexitySpectrum": "Low complexity, focusing on essential elements and clear navigation. The design avoids visual clutter.",
+        "gridAlignmentSpectrum": "Symmetrical and balanced, utilizing a clean grid system for order and clarity. Elements are aligned to create visual harmony.",
+        "negativeSpaceUsage": "Extensive use of whitespace to define sections, separate elements, and create a sense of calm and focus."
+      },
+      "heroSectionLayout": "**The Elegant Introduction**\nComposition (Tailwind Spec): Full-screen container (`h-screen grid place-items-center p-8`). Headline (`text-7xl font-bold leading-tight`) and Subheadline (`text-2xl font-light leading-relaxed`) are vertically centered and left-aligned within a max-width container. Primary CTA button (`bg-primary text-primaryForeground font-bold py-4 px-8 rounded-lg text-xl`) is positioned below the subheadline.\nSignature Hook (Framer Motion Spec): Parent `motion.div` for the text content uses `variants` with `transition: { staggerChildren: 0.05 }`. Headline `motion.h1` and Subheadline `motion.p` have variants with `initial={{ opacity: 0, y: 30 }}` and `animate={{ opacity: 1, y: 0 }}`. Button has a subtle `whileHover={{ scale: 1.02, backgroundColor: '#0056b3' }}`."
+    },
+    "graphicElements": {
+      "icons": "Simple, line-based icons with a consistent stroke weight, using the accent blue or dark gray.",
+      "stickers": "",
+      "illustrations": "Minimalist, abstract illustrations or subtle graphic elements that complement the professional tone, avoiding busy or overly detailed artwork."
+    },
+    "designSummary": "**The Serene Command Center: Elegant Minimalism for Professional Clarity**\n\nThe Vision: To create a digital sanctuary for professionals, mirroring the quiet confidence and meticulous organization of a high-end bespoke service. The design will embody elegance through generous whitespace, balanced symmetry, and a refined typographic hierarchy. It's about presenting a powerful, yet understated, tool that instills trust and communicates premium quality without being ostentatious.\n\n**Execution Blueprint:**\n1. Embrace Generous Whitespace: Every element will be afforded ample breathing room, creating a sense of calm and focus. This is the foundation of elegance.\n2. Balanced Layouts: Prioritize symmetrical arrangements and clear visual flow. Content blocks will be thoughtfully aligned to guide the user's eye effortlessly.\n3. Refined Typography: A classic serif for headlines will convey authority and sophistication, while a clean, light sans-serif for body text ensures utmost readability and modern clarity.\n4. Subtle Color Accents: A dominant palette of off-white and soft greys will be punctuated by a single, sophisticated blue accent for interactive elements, reinforcing professionalism and trust.",
+    "palette": {
+      "colors": {
+        "background": "#F8F9FA",
+        "secondary": "#E0E0E0",
+        "customColors": [
+          {
+            "name": "accentBlue",
+            "value": "#007AFF"
+          },
+          {
+            "name": "lightGrayBackground",
+            "value": "#F8F9FA"
+          },
+          {
+            "name": "darkText",
+            "value": "#333333"
+          },
+          {
+            "name": "borderGray",
+            "value": "#D3D3D3"
+          }
+        ],
+        "foreground": "#333333",
+        "secondaryForeground": "#333333",
+        "primaryForeground": "#FFFFFF",
+        "primary": "#007AFF"
+      },
+      "paletteUsageGuide": "The primary palette consists of a clean off-white background (#F8F9FA) and dark text (#333333) for maximum readability. A sophisticated blue (#007AFF) serves as the primary accent for CTAs, links, and key interactive elements. A lighter gray (#E0E0E0) is used for secondary backgrounds or dividers. Custom colors include a specific accent blue, a light gray for section backgrounds, dark text for contrast, and a subtle border gray.",
+      "paletteAccessibilityNotes": "Ensure sufficient contrast ratios between text and background colors, especially for primary and secondary text elements. The primary blue accent is chosen for its visibility against white and light gray backgrounds. All interactive elements using the accent blue must have clear hover states and sufficient contrast with their foreground text."
+    }
+  },
+  "initialPrompt": "Build a professional, Stripe-compliant landing page for a digital product called: “Private Professional Command Center – Notion Template”\n\nBUSINESS TYPE:\nDigital productivity product (Notion template). No services, no consulting, no adult content.\n\nPRIMARY GOAL:\nSell a one-time-purchase Notion template with a clear value proposition, pricing, and trust signals.\n\nTARGET AUDIENCE:\nIndependent professionals, coaches, consultants, and therapists managing 5–50 private clients who need organized client records, session notes, finance tracking, and workflows.\n\nTONE & STYLE:\nProfessional, modern, discreet, business-focused, trustworthy.\nClean white/blue color palette.\nClear typography.\nMobile responsive.\nNo hype language. No income guarantees.\n\nSITE STRUCTURE:\nSingle-page landing page with anchored sections AND separate policy pages.\n\nREQUIRED SECTIONS (IN THIS ORDER):\n\n1) HEADER / NAVIGATION\n- Simple top navigation with links:\n  Home | Product | Pricing | Terms | Refund Policy | Contact\n\n2) HERO SECTION\n- Headline:\n  “Finally, A Client Management System That Actually Works”\n- Subheadline:\n  “The Complete Notion Template for Coaches, Consultants & Therapists Managing 5–50 Private Clients”\n- Primary CTA button:\n  “Get Started – $97”\n- Button scrolls to Pricing section\n\n3) PROBLEM SECTION (Background: light gray)\nTitle: “Sound Familiar?”\nThree columns:\n- Lost Client Information\n- Missed Follow-ups\n- Financial Chaos\nEach with short descriptive text explaining the pain points.\n\n4) PRODUCT DESCRIPTION SECTION (Anchor ID: product)\nTitle:\n“Introducing: Private Professional Command Center”\nExplain clearly that this is a pre-built Notion template system.\nMention:\n- Built on Notion (free account)\n- Includes 4 interconnected databases:\n  Client CRM, Session Notes, Finance Tracker, Project Management\n- No setup required\n- Duplicate and use immediately\n\n5) WHAT’S INCLUDED SECTION\nFour feature blocks:\n- Client CRM Database\n- Session Notes System\n- Finance Tracker\n- Project Management\nEach block explains benefits and use cases.\nInclude a BONUS section listing:\n- Dashboard\n- Templates\n- Setup guide\n- Video walkthrough\n- Email support\n\n6) WHO THIS IS FOR\nTwo columns:\n- “This is for you if…”\n- “This might not be for you if…”\nInclude disclaimer about HIPAA and enterprise needs.\n\n7) PRICING SECTION (Anchor ID: pricing)\nHighlighted pricing card:\n- Product name\n- One-time payment\n- Price: $97\n- No monthly fees\n- Lifetime access\n- Feature checklist\n- Buy Now button (placeholder for Stripe checkout)\n- Trust line:\n  “Secure payment • Instant digital delivery • 30-day guarantee”\n\n8) FAQ SECTION\nAnswer common questions:\n- What do I receive?\n- Is Notion required?\n- How is it delivered?\n- Is there a refund policy?\n\n9) FINAL CTA SECTION\nEncouraging headline\nButton linking to pricing section\n\n10) FOOTER\nInclude:\nLuxLairs LLC\nProfessional Notion Templates for Service Professionals\n\nLinks:\nTerms of Service | Refund Policy | Privacy Policy | Contact\n\nBusiness email:\nsupport@luxlairs.com\n\nFooter disclaimer:\n“This is a digital product. No physical items shipped. Secure payments processed by Stripe.”\n\nADDITIONAL PAGES TO GENERATE:\n- Terms of Service\n- Refund Policy\n- Privacy Policy\n- Contact Page\n\nEach policy page should:\n- Be clean and readable\n- Include a “Back to Home” link\n- Include last updated date\n\nCONSTRAINTS:\n- No adult or explicit language\n- No claims of guaranteed results\n- Clear statement that this is a digital productivity tool\n- Must be suitable for Stripe business verification\n\nOUTPUT:\nGenerate the full website with all sections, clean layout, and editable content.",
+  "status": "GENERATING",
+  "generatingOptions": {
+    "siteNameStatus": "COMPLETED",
+    "siteDomainStatus": "IN_PROGRESS",
+    "brandBookStatus": "COMPLETED",
+    "planStatus": "COMPLETED"
+  },
+  "revision": "9",
+  "createdDate": "2026-01-20T21:45:41.395Z",
+  "updatedDate": "2026-01-20T21:46:09.257Z",
+  "attachments": {
+    "contentImagesUrls": [],
+    "inspirationImagesUrls": []
+  },
+  "selectedBrandingPresetId": "00000000-c2f1-4b82-ba89-b716e68feb5f",
+  "plan": "\n\n```json\n{\n  \"sections\": [\n    {\n      \"id\": \"overview\",\n      \"title\": \"## Overview\",\n      \"content\": \"A professional single-page landing site for selling a Notion template digital product with clear pricing, product information, trust signals, and separate policy pages.\"\n    },\n    {\n      \"id\": \"key-features\",\n      \"title\": \"## Key features\",\n      \"content\": \"- **View Product Information**: Browse detailed information about the Notion template, including features, benefits, and what's included.\\n- **Purchase Digital Product**: Complete a one-time purchase of the digital template with secure payment processing.\\n- **View Pricing Details**: See transparent pricing information with a clear breakdown of what's included in the purchase.\\n- **View FAQ Information**: Access answers to common questions about the product, delivery, and refund policy.\\n- **View Terms of Service**: Read the complete terms and conditions governing the purchase and use of the digital product.\\n- **View Refund Policy**: Understand the 30-day money-back guarantee and refund process.\\n- **View Privacy Policy**: Review how customer data is collected, used, and protected.\\n- **Submit Contact Form**: Send inquiries or support requests through a contact form.\",\n      \"metadata\": [\n        { \"id\": \"view-product-information\", \"name\": \"View Product Information\" },\n        { \"id\": \"purchase-digital-product\", \"name\": \"Purchase Digital Product\" },\n        { \"id\": \"view-pricing-details\", \"name\": \"View Pricing Details\" },\n        { \"id\": \"view-faq-information\", \"name\": \"View FAQ Information\" },\n        { \"id\": \"view-terms-of-service\", \"name\": \"View Terms of Service\" },\n        { \"id\": \"view-refund-policy\", \"name\": \"View Refund Policy\" },\n        { \"id\": \"view-privacy-policy\", \"name\": \"View Privacy Policy\" },\n        { \"id\": \"submit-contact-form\", \"name\": \"Submit Contact Form\" }\n      ]\n    },\n    {\n      \"id\": \"structure\",\n      \"title\": \"## Structure\",\n      \"content\": \"- **Header (Reusable)**: Navigation bar with links to Home, Product section, Pricing section, Terms, Refund Policy, and Contact.\\n- **Home Page**: Single-page landing page containing Hero section, Problem section, Product Description section (anchor: product), What's Included section, Who This Is For section, Pricing section (anchor: pricing), FAQ section, and Final CTA section.\\n- **Terms of Service Page**: Standalone page displaying the complete terms and conditions with a back-to-home link.\\n- **Refund Policy Page**: Standalone page explaining the 30-day money-back guarantee and refund process with a back-to-home link.\\n- **Privacy Policy Page**: Standalone page detailing data collection and privacy practices with a back-to-home link.\\n- **Contact Page**: Standalone page with a contact form for customer inquiries and support requests.\\n- **Footer (Reusable)**: Company information (LuxLairs LLC), links to policy pages and contact, business email (support@luxlairs.com), and disclaimer about digital product delivery.\"\n    }\n  ],\n  \"apps\": [\n    {\n      \"id\": \"wix-stores\",\n      \"keyFeatures\": [\n        { \"id\": \"view-product-information\", \"name\": \"View Product Information\" },\n        { \"id\": \"purchase-digital-product\", \"name\": \"Purchase Digital Product\" },\n        { \"id\": \"view-pricing-details\", \"name\": \"View Pricing Details\" }\n      ]\n    },\n    {\n      \"id\": \"wix-cms\",\n      \"keyFeatures\": [\n        { \"id\": \"view-faq-information\", \"name\": \"View FAQ Information\" },\n        { \"id\": \"view-terms-of-service\", \"name\": \"View Terms of Service\" },\n        { \"id\": \"view-refund-policy\", \"name\": \"View Refund Policy\" },\n        { \"id\": \"view-privacy-policy\", \"name\": \"View Privacy Policy\" },\n        { \"id\": \"submit-contact-form\", \"name\": \"Submit Contact Form\" }\n      ]\n    }\n  ],\n  \"version\": \"4.0.0\"\n}\n```",
+  "designerData": {
+    "designerId": "45d286a9-c2d3-4558-807d-a3f26205dc86",
+    "designerName": "Elise",
+    "selectionMethod": "UNSELECTED"
+  }
+}
