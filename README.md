@@ -1,5 +1,7 @@
 # Wixstro - Wix Astro Template
 
+> **Note**: This repository is named `notion-shelf` but contains the **Wixstro** project - a Wix Astro template. The repository name does not reflect the actual project content.
+
 A modern, full-featured Wix Astro template built with React, TypeScript, and Tailwind CSS. This template provides a solid foundation for building dynamic, interactive websites with Wix's powerful ecosystem.
 
 ## 🚀 Features
